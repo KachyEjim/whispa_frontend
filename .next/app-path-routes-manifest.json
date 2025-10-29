@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/auth-demo/page": "/auth-demo",
+  "/components/page": "/components",
+  "/dashboard/page": "/dashboard",
+  "/favicon.ico/route": "/favicon.ico",
+  "/landing/page": "/landing",
+  "/page": "/",
+  "/reset-password/page": "/reset-password",
+  "/u/[username]/[slug]/page": "/u/[username]/[slug]"
+}
