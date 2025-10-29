@@ -4,6 +4,7 @@
  * This creates the preview image shown on social media
  */
 
+import { API_URL } from '@/lib/api/baseApi';
 import { ImageResponse } from 'next/og';
 
 export const runtime = 'edge';
@@ -103,8 +104,7 @@ export default async function Image({
 }) {
   try {
     // Fetch board data
-    const apiUrl =
-      process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4001/api';
+    const apiUrl = API_URL;
     const response = await fetch(
       `${apiUrl}/u/${params.username}/${params.slug}`,
     );

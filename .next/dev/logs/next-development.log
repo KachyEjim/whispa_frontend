@@ -1,2 +1,9 @@
-[00:00:02.736] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
-[00:00:03.339] Server  LOG      ✓ Ready in 2.8s
+[00:00:03.779] Server  WARN     ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+[00:00:05.616] Server  LOG      ✓ Ready in 4.9s
+[00:00:16.118] Server  LOG      ○ Compiling / ...
+[00:01:06.932] Browser WARN    Image with src "/logo3.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:01:42.182] Browser WARN    Image with src "/logo3.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[00:08:19.590] Server  LOG        Reload env: .env
+[00:08:20.178] Server  LOG      ✓ Compiled in 1ms
+[00:09:05.191] Browser WARN    Image with src "/logo3.jpeg" has "fill" but is missing "sizes" prop. Please add it to improve page performance. Read more: https://nextjs.org/docs/api-reference/next/image#sizes
+[01:00:07.055] Server  LOG      ✓ Compiled in 673ms

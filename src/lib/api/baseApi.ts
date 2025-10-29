@@ -6,7 +6,9 @@
 import { createApi, fetchBaseQuery } from '@reduxjs/toolkit/query/react';
 
 // Get API URL from environment variables
-const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4001/api';
+export const API_URL =
+  process.env.NEXT_PUBLIC_API_URL ||
+  'https://whispa-backend-d8iw.onrender.com/api';
 
 export const baseApi = createApi({
   reducerPath: 'api',

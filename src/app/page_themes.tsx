@@ -236,6 +236,7 @@ function SimplePageContent() {
           <SharePanel
             shareUrl={createdBoard.share.publicUrl}
             boardTitle={createdBoard.title}
+            selectedTheme={0}
             onClose={handleSharePanelClose}
           />
         </div>

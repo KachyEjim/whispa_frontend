@@ -6,7 +6,11 @@
     "dev": "next dev -H 0.0.0.0",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "health-check": "node health-check.js",
+    "push-env": "bash push-env-and-deploy.sh",
+    "vercel-deploy": "vercel --prod",
+    "vd": "bash push-env-and-deploy.sh"
   },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^7.1.0",
